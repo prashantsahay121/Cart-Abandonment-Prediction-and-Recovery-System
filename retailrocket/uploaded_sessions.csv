@@ -1,0 +1,11 @@
+visitor_id,num_views,num_addtocart,num_transactions,unique_items,session_duration,Email,Name,Product Name
+U1001,5,2,0,4,800,prashantsahay121@gmail.com,Prashant Sahay,Mobile
+U1002,3,1,0,2,450,rahulraj42@gmail.com,Rahul Raj,Headphones
+U1003,7,3,1,5,1200,yashveers138@gmail.com,Yash Bhai,Laptop
+U1004,6,2,0,3,650,swatikumari08072005@gmail.com,Saksham Verma,Smartwatch
+U1005,2,0,0,1,200,nitin.yadav@gmail.com,Nitin Yadav,Charger
+U1006,8,4,1,6,1350,snehasingh06@gmail.com,Sneha Singh,Tablet
+U1007,4,1,0,2,500,techtesting524@gmail.com,Ravi Sharma,Keyboard
+U1008,9,3,0,4,950,neha.kapoor@gmail.com,Neha Kapoor,Power Bank
+U1009,5,2,1,3,720,ayushmittal77@gmail.com,Ayush Mittal,Monitor
+U1010,6,3,0,5,1050,sahayprashant121@gmail.com,Kumar Prashant,Camera

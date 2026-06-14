@@ -1,0 +1,5 @@
+visitor_id,num_views,num_addtocart,num_transactions,unique_items,session_duration,Email,Name,Product Name,session_time,abandoned,offer_sent,recovery_rate,recovered,revenue,profit,message
+U1000,5,2,0,4,800,prashantsahay121@gmail.com,Prashant Sahay,Mobile,2025-07-14 22:24:39.769801,1,10% Discount,60%,✅ Recovered,1200,200,🌟 10% Discount sent → User clicked & purchased.
+U1001,3,1,0,2,450,rahulraj42@gmail.com,Rahul Raj,Headphones,2025-07-14 21:49:39.769801,1,10% Discount,25%,❌ No Response,0,0,📬 10% Discount sent → User ignored the offer.
+U1007,9,3,0,4,950,swatikumari08072005@gmail.com,Neha Kapoor,Power Bank,2025-07-14 22:16:39.769801,1,10% Discount,60%,❌ No Response,0,0,📬 10% Discount sent → User ignored the offer.
+U1003,6,2,0,3,650,nitin.yadav@gmail.com,Saksham Verma,Smartwatch,2025-07-14 21:35:39.769801,1,10% Discount,60%,❌ No Response,0,0,📬 10% Discount sent → User ignored the offer.
